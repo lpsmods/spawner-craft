@@ -9,18 +9,10 @@ Craft spawn eggs & spawners!
 
 ## Mod Data
 
-| Key       | Value           |
-| --------- |-----------------|
-| namespace | `spawnercraft`  |
-| slug      | `spawner-craft` |
-
-## Loaders
-
-- Bedrock
-- Data Pack
-- Fabric
-- Forge
-- NeoForge
+| Key       | Value                |
+| --------- |----------------------|
+| namespace | `lpsm_spawner_craft` |
+| slug      | `spawner-craft`      |
 
 ## LINKS
 
